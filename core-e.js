@@ -9,6 +9,16 @@ var minhasRegras_syy = [
 ];
 
 var modaisDisponiveis = {
+  'btnClock': function() {
+    return {
+      title: "clock",
+      type: "clock",
+      context: { tipo:"analogico", mostrarNumeros:true  },
+      size: "360",
+      includePlayer: "no",
+      description: ""
+    };
+  },
   'btnFileExplorer': function() {
     return {
       title: "fileExplorer",
@@ -845,7 +855,7 @@ fcas_lightbox_gerarMenu({ lang: "en",
     { nome: "Documents", botoes: [{ id: "btnPDF", texto: "View PDF" }] },
     { nome: "Location", botoes: [{ id: "btnMap", texto: "View Map" }] },
     { "nome": "Navigation & Structure", "botoes": [{ id: "btnFileExplorer", texto: "View File Explorer" }, { id: "btnSearchBar", texto: "View Search Bar", pro:true }, { "id": "btnTree", "texto": "View File Tree" }, { "id": "btnMindmap", "texto": "View Mind Map" } ] },
-    { "nome": "Utility-focused & Dynamic", "botoes": [{ id: "btnClipboard", texto: "View Clipboard", pro:true }, { id: "btnStorageStatus", texto: "View Storage Status", pro:true }, { id: "btnAgenda", texto: "View Agenda" }, { id: "btnLeaderboard", texto: "View Ranking" }, { "id": "btnProfile", "texto": "View Profile" }, { "id": "btnRaffle", "texto": "View Draw" }, { "id": "btnParticipants", "texto": "View Participants" }, { "id": "btnCalendar", "texto": "View Calendar" }, { "id": "btnAd", "texto": "View Ad" }, { "id": "btn3DText", "texto": "View 3D Text" }] },
+    { "nome": "Utility-focused & Dynamic", "botoes": [{ id: "btnClipboard", texto: "View Clipboard", pro:true }, { "id": "btnClock", "texto": "View Clock" }, { id: "btnStorageStatus", texto: "View Storage Status", pro:true }, { id: "btnAgenda", texto: "View Agenda" }, { id: "btnLeaderboard", texto: "View Ranking" }, { "id": "btnProfile", "texto": "View Profile" }, { "id": "btnRaffle", "texto": "View Draw" }, { "id": "btnParticipants", "texto": "View Participants" }, { "id": "btnCalendar", "texto": "View Calendar" }, { "id": "btnAd", "texto": "View Ad" }, { "id": "btn3DText", "texto": "View 3D Text" }] },
     { nome: "Business", botoes: [{ id: "btnPaymentMethods", texto: "View Payment Methods", pro:true }, { id: "btnCart", texto: "View Cart", pro:true }, { id: "btnCoupon", texto: "View Coupon" }, { id: "btnContact", texto: "View Contact" }, { id: "btnProduct", texto: "View Product" }, { id: "btnPricePlan", texto: "View Pricing Plan" },  { "id": "btnVirtualCard", "texto": "View Virtual Card" }, { "id": "btnVCC", "texto": "View Credit Card" }] }
   ]
 });
