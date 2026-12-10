@@ -825,6 +825,7 @@ if(currentTheme=="dark"){
       menu: fcasfs_obter_booleano("menu", true),
       loader: fcasfs_obter_booleano("loader", true),
       click_close: fcasfs_obter_booleano("click_close", false),
+      priority: fcasfs_obter_booleano("priority", false) ? 0 : 1,
       itens: obj,
       include: { player: contentOptions.includePlayer },
       content: {
