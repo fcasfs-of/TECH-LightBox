@@ -823,6 +823,7 @@ if(currentTheme=="dark"){
       remove_efect: fcasfs_obter_booleano("remove_efect", false),
       menu: fcasfs_obter_booleano("menu", true),
       loader: fcasfs_obter_booleano("loader", true),
+      priority: fcasfs_obter_booleano("priority", false) ? 0 : 1,
       click_close: fcasfs_obter_booleano("click_close", false),
       itens: obj,      
       include: { player: contentOptions.includePlayer },
