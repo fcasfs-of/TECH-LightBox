@@ -1,7 +1,7 @@
 const minhasOpcoes_ICONS = {
   cat_interface: '<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.25z"/></svg>',
   menu: '<svg viewBox="0 0 1024 1024"><path d="M160 448a32 32 0 01-32-32V160.064a32 32 0 0132-32h256a32 32 0 0132 32V416a32 32 0 01-32 32H160zm448 0a32 32 0 01-32-32V160.064a32 32 0 0132-32h255.936a32 32 0 0132 32V416a32 32 0 01-32 32H608zM160 896a32 32 0 01-32-32V608a32 32 0 0132-32h256a32 32 0 0132 32v256a32 32 0 01-32 32H160zm448 0a32 32 0 01-32-32V608a32 32 0 0132-32h255.936a32 32 0 0132 32v256a32 32 0 01-32 32H608z"/></svg>',
-  click_close: '<svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c-1.1-.9-2-2-2-2zm-2 10H7v-2h10v2z"/></svg>',
+  click_close: '<svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v6h2V7h14v10h-6v2h6c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7.5 13l-2.5 7 2.5-1.5L10 20l-2.5-7z"/></svg>',
   zoom: '<svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM10 7H9v2H7v1h2v2h1v-2h2V9h-2V7z"/></svg>',
   btn_top: '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>',
   cat_bg: '<svg x="0px" y="0px" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve"><g><g><g><path d="M490.667,213.333H192c-11.797,0-21.333,9.557-21.333,21.333V448c0,11.776,9.536,21.333,21.333,21.333h298.667c11.797,0,21.333-9.557,21.333-21.333V234.667C512,222.891,502.464,213.333,490.667,213.333z"/><path d="M341.333,170.667V64c0-11.776-9.536-21.333-21.333-21.333H21.333C9.536,42.667,0,52.224,0,64v213.333c0,11.776,9.536,21.333,21.333,21.333H128v-64c0-35.285,28.715-64,64-64H341.333z"/></g></g></g></svg>',
@@ -15,7 +15,7 @@ const minhasOpcoes_ICONS = {
   media_player: '<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>'
 };
 
-function obterIconeMinhasOpcoes(nome) {  return minhasOpcoes_ICONS[nome] || "";  }  
+function obterIconeMinhasOpcoes(nome) {  return minhasOpcoes_ICONS[nome] || "";   }
 
 const minhasOpcoes = [
   { isCategoria: true, titulo: { pt: "Interface e Menu", en: "Interface & Menu" }, svg: obterIconeMinhasOpcoes("cat_interface") },
