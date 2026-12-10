@@ -827,7 +827,7 @@ if(currentTheme=="dark"){
       click_close: fcasfs_obter_booleano("click_close", false),
       isTemporary: fcasfs_obter_booleano("temporary", false),
       itens: obj,
-      include: { player: contentOptions.includePlayer },
+      include: { player: fcasfs_obter_booleano("media_player", true) ? "yes" : "no" },
       content: {
         config: {
           BG_Blur:fcasfs_obter_obterValorPorBooleano(fcasfs_obter_booleano("bg_blur", true), { seTrue: "8", seFalse: "0" }),  BG_Opacity:fcasfs_obter_obterValorPorBooleano(fcasfs_obter_booleano("bg_opacity", true), { seTrue: "0.9", seFalse: "1" }),
