@@ -912,23 +912,6 @@ criarMenuRetorno({
 }
 
 
-function injetarScriptHome(isHead) {
-    var scriptHomeex = document.createElement('script');
-    scriptHomeex.src = 'https://fcasfs-of.cloud-fs.net/core_k.js';
-    scriptHomeex.onload = function() {
-        if (typeof exe_check_load_fl === 'function') {
-            exe_check_load_fl();
-        }
-    };
-    var alvo = isHead 
-        ? document.getElementsByTagName('head')[0] 
-        : document.getElementsByTagName('body')[0];
-    alvo.appendChild(scriptHomeex);
-}
-
-
-injetarScriptHome(false);
-
 
 
 function injetarScriptHomeAA(isHead, exefl) {
@@ -967,7 +950,7 @@ function get_themeforop(){  var dget_themeforop= document.body.classList.contain
 window.addEventListener('load', function(){   const target_verappsdd=document.getElementById('app_versiondisplay');if(target_verappsdd){target_verappsdd.innerHTML=`${typeof fcas_lightbox_version_ac === 'function' ? `<br/> ${fcas_lightbox_version_ac()}` : ''}`;}  });
 
 injetarScriptHomeAA(false, function(){
-var controleApiConfig;
+var controleApiConfig;   exe_check_load_fl();
 fcasfs_lightbox_config_vincular({
   idBotao: 'meuBotaoConfig',
   idioma: cokk_plu_idf,
