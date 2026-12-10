@@ -894,7 +894,7 @@ if (typeof criarMenuRetorno === 'function'){
 criarMenuRetorno({
     idioma: cokk_plu_idf,
     fixo: false, novaAba: false,    posicao: 'top-center',
-    estaticoLarguraToda: true, alinhamento: 'center', 
+    estaticoLarguraToda: true, alinhamento: 'center',    espacoAcima: "8px",  distanciaBorda: "12px",
     negrito: true,    italico: false,    sublinhado: false,    efeitoTransicao: true,  estaticoLarguraInclui_arredondamento: true,  
     //urlPrincipal: 'https://fcasfs-of.cloud-fs.net/'+criarMenuRetorno_on,
     itens: [
