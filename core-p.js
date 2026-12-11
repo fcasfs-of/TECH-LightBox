@@ -815,7 +815,7 @@ if(currentTheme=="dark"){
 
   function openModal(contentOptions,obj) {
     fsmodal_open({
-      id: "previ_box",
+      id: "previ_box", nomeApi:"fcasfs_lb_of", 
       tiptext: "",
       scroll_hide: "yes",
       noclose: false, noprint:true,nodownload:true,nocontextmenu:true, 
