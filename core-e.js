@@ -824,6 +824,7 @@ if(currentTheme=="dark"){
       menu: fcasfs_obter_booleano("menu", true),
       loader: fcasfs_obter_booleano("loader", true),
       isTemporary: fcasfs_obter_booleano("temporary", false),
+      KeyboardNav: fcasfs_obter_booleano("keyboard_nav", false), 
       click_close: fcasfs_obter_booleano("click_close", false),
       itens: obj,      
       include: { player: fcasfs_obter_booleano("media_player", true) ? "yes" : "no" },
