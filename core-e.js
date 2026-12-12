@@ -9,6 +9,16 @@ var minhasRegras_syy = [
 ];
 
 var modaisDisponiveis = {
+  'btnPlantaCasa': function() {
+    return {
+      title: "House",
+      type: "HousePlan",
+      context: { temFachada: true, corFachada: "#78695c", caixaCorreio: true, campainha: true, elementos: [ { tipo: 'hall_entrada', w: 140, h: 140, cor: '#94a3b8', conteudo: 'Aparador / Espelho', janelas: [], portas: [{ lado: 'base', tam: 50 }] }, { tipo: 'sala_estar', w: 260, h: 180, cor: '#cbd5e1', conteudo: 'Sofá de Canto / Home Theater Largo / Mesa de centro com tapete / Poltronas laterais de leitura', janelas: [{ lado: 'base', tam: 80 }], portas: [{ lado: 'esquerda', tam: 45 }] }, { tipo: 'sala_jantar', w: 200, h: 150, cor: '#cbd5e1', conteudo: 'Mesa de Jantar 12 Lugares', janelas: [{ lado: 'topo', tam: 60 }], portas: [] }, { tipo: 'suite_master', w: 240, h: 200, cor: '#e2e8f0', conteudo: 'Cama King / Closet Integrado', janelas: [{ lado: 'topo', tam: 80 }], portas: [{ lado: 'base', tam: 45 }] }, { tipo: 'quarto_hospedes', w: 180, h: 150, cor: '#e2e8f0', conteudo: 'Duas Camas de Solteiro', janelas: [{ lado: 'direita', tam: 60 }], portas: [{ lado: 'esquerda', tam: 40 }] }, { tipo: 'escritorio_home_office', w: 160, h: 140, cor: '#cbd5e1', conteudo: 'Mesa Gamer / Estante Livros', janelas: [{ lado: 'topo', tam: 50 }], portas: [{ lado: 'base', tam: 40 }] }, { tipo: 'banheiro_suite', w: 110, h: 110, cor: '#94a3b8', conteudo: 'Jacuzi / Box Vidro', janelas: [{ lado: 'topo', tam: 30 }], portas: [{ lado: 'esquerda', tam: 35 }] }, { tipo: 'lavabo_social', w: 100, h: 100, cor: '#94a3b8', conteudo: 'Bancada Mármore', janelas: [{ lado: 'direita', tam: 25 }], portas: [{ lado: 'topo', tam: 35 }] }, { tipo: 'cozinha_gourmet', w: 220, h: 160, cor: '#cbd5e1', conteudo: 'Ilha Central / Torre Quente', janelas: [{ lado: 'direita', tam: 70 }], portas: [{ lado: 'esquerda', tam: 45 }] }, { tipo: 'despensa_alimentos', w: 100, h: 110, cor: '#94a3b8', conteudo: 'Prateleiras Modulares', janelas: [], portas: [{ lado: 'base', tam: 35 }] }, { tipo: 'lavanderia_area_servico', w: 150, h: 130, cor: '#94a3b8', conteudo: 'Máquinas Lavar / Varal', janelas: [{ lado: 'base', tam: 40 }], portas: [{ lado: 'topo', tam: 40 }] }, { tipo: 'adega_vinhos', w: 120, h: 120, cor: '#475569', conteudo: 'Climatizador / Suportes Madeira', janelas: [], portas: [{ lado: 'direita', tam: 35 }] }, { tipo: 'garagem_coberta', w: 200, h: 220, cor: '#475569', conteudo: 'Espaço 2 Carros Grandes', janelas: [], portas: [{ lado: 'topo', tam: 50 }] }, { tipo: 'sotao_deposito', w: 140, h: 110, cor: '#64748b', conteudo: 'Caixas de Armazenamento', janelas: [{ lado: 'topo', tam: 30 }], portas: [{ lado: 'base', tam: 35 }] }, { tipo: 'varanda_gourmet', w: 220, h: 140, cor: '#b45309', conteudo: 'Churrasqueira / Chopeira', janelas: [], portas: [{ lado: 'topo', tam: 60 }] }, { tipo: 'piscina', w: 180, h: 260, externo: true, conteudo: 'Prainha / Cascata / Hidromassagem / Sistema de bombas automatizado / Iluminação em LED RGB' }, { tipo: 'deck_solarium', w: 160, h: 160, cor: '#d97706', externo: true, conteudo: 'Espreguiçadeiras / Ombrelone' }, { tipo: 'casa_maquinas', w: 100, h: 90, cor: '#475569', externo: true, conteudo: 'Bombas / Gerador Cloro', janelas: [], portas: [{ lado: 'base', tam: 30 }] } ] },
+      size: "360",
+      includePlayer: "no",
+      description: ""
+    };
+  },
   'btnClock': function() {
     return {
       title: "clock",
@@ -846,7 +856,7 @@ if(currentTheme=="dark"){
 
 fcas_lightbox_gerarMenu({ lang: "en", 
   categorias: [
-    { nome: "Visual Media", botoes: [{ id: "btnImage", texto: "View Image" }, { id: "btnSVG", texto: "View SVG" }, { id: "btnObject3d", texto: "View Object 3D", pro:true }] },
+    { nome: "Visual Media", botoes: [{ id: "btnImage", texto: "View Image" }, { id: "btnSVG", texto: "View SVG" }, { id: "btnObject3d", texto: "View Object 3D", pro:true }, { id: "btnPlantaCasa", texto: "View Architectural House Plan", pro:true }] },
     {"nome": "Publication", "botoes": [{ id: "btnEmail", texto: "View Email", pro:true },{ id: "btnBook", texto: "View Book", pro:true }, { id: "btnJournal", texto: "View Journal" }, { id: "btnFAQ", texto: "View FAQ" }, { id: "btnBanner", texto: "View Banner" }, { "id": "btnBlogPost", "texto": "View Blog Post" }, { id: "btnChangelog", texto: "View Changelog" }] },
     { nome: "Gallery", botoes: [{ id: "btnGallery", texto: "View Gallery" }, { id: "btnSlideshow", texto: "View Slideshow" }, { id: "btnCarrossel", texto: "View Carousel" }, { "id": "btnTimeline", "texto": "View Timeline" }] },
     { nome: "Text & Links", botoes: [{ id: "btnIframeHTML", texto: "View HTML" }, { id: "btnMarquee", texto: "View Marquee", pro:true }, { id: "btnButtonRes", texto: "View Responsive Button" }, { id: "btnNotepad", texto: "View Notepad" }, { id: "btnText", texto: "View Text" }, { id: "btnLink", texto: "View Link" }] },
