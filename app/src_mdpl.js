@@ -8,6 +8,7 @@ function create_mdpl_file(ob){  return { get:function(id){  return ob.files[id];
 
 function convertSecondsDurationto(duration){ var seconds = duration; var hours = Math.floor(seconds / 3600); var minutes = Math.floor((seconds - (hours * 3600)) / 60); seconds = Math.floor(seconds - (hours * 3600) - (minutes * 60)); if (hours < 10) {hours = "0"+hours;} if (minutes < 10) {minutes = "0"+minutes;} if (seconds < 10) {seconds = "0"+seconds;} var time = hours+':'+minutes+':'+seconds; return time; } 
 function convertDurationtoSeconds(duration){ const timhdfff= duration.split(':'); if(timhdfff.length==1){ return Number(timhdfff[0]); } else if(timhdfff.length==2){ return Number(timhdfff[0]) * 60 + Number(timhdfff[1]); } else{ return Number(timhdfff[0]) * 60 * 60 + Number(timhdfff[1]) * 60 + Number(timhdfff[2]); } }
+
 function PlayerOSDEv_formatarVelocidade(v) { var s = Math.round((v == null || v === '' || isNaN(Number(v)) ? 1 : Number(v)) * 100); return (s / 100).toFixed(s % 10 === 0 ? 1 : 2); }
 
 function PlayerSize(df,wid,hei){ var inssdsd = document.getElementById(df); if(inssdsd){ if(wid && wid!="" && wid!=null && wid!="undefined"){ inssdsd.style.width=wid+" !important"; } if(hei && hei!="" && hei!=null && hei!="undefined"){ inssdsd.style.height=hei+" !important"; } } }
