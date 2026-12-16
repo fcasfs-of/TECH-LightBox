@@ -1,6 +1,5 @@
 var settingsplayer={ color_icons:"#63B8FF", color_texts:"#00EEEE", config:{ fontstyle:"none", textdecoration:"none", texttransform:"none", textbold:true, }, controls:true, id:"fs001", active:"yes",typeplayer:"1",modeplayer:"url",loop:"0",autoplay:"1",title:"",poster:"",files:"#",fontstyle:"",textdecoration:"",texttransform:"",fontweight:"bold",colortexts:"FFFFFF",coloricons:"FFFFFF",volume:"1",mute:"0",menu:"0",seek:"0",share:"0",showplaylist:"0",fullscreen:"0",contextmenu_display:"no",share_disp:"no",contextmenu_namedisplay:"TECH - PLAYER: BETA", error:"" };   var listfrr_is={};   var fplayeri;   var var_versionpropg="";   
-
-function mchangelag(nn) {  if(nn){  location.href=nn;  }  }
+function mchangelag(nn) {  if(nn){  location.href=nn;  }  }    
 function stringno_valtext(id,g) {   var dfyyggdfgetLastdRofw=id;   if(id=="undefined"){     dfyyggdfgetLastdRofw=g;    }       if(id==undefined){     dfyyggdfgetLastdRofw=g;    }    return dfyyggdfgetLastdRofw;    }
 function pl_dispNav(a) {  return document.getElementById(a);  }      function fmdplex_loadex_txv(t){  if(t==""){    return "";  }   if(t=="undefined"){    return "";  }     if(t==undefined){    return "";  }   else {  return t; }  }   
 
