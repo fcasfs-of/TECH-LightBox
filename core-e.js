@@ -927,6 +927,17 @@ criarMenuRetorno({
 
 
 
+function injetarScriptHomeAsTo(isHead) {
+    var scriptHomeex = document.createElement('script');
+    scriptHomeex.src = 'store/list.js';
+    scriptHomeex.onload = function() {
+scriptHomeex.remove();
+    };
+    var alvo = isHead 
+        ? document.getElementsByTagName('head')[0] 
+        : document.getElementsByTagName('body')[0];
+    alvo.appendChild(scriptHomeex);
+}
 function injetarScriptHomeAA(isHead, exefl) {
     var scriptHomeex = document.createElement('script');
     scriptHomeex.src = 'core-a.js';
