@@ -977,8 +977,8 @@ function get_themeforop(){  var dget_themeforop= document.body.classList.contain
 
 window.addEventListener('load', function(){   const target_verappsdd=document.getElementById('app_versiondisplay');if(target_verappsdd){target_verappsdd.innerHTML=`${typeof fcas_lightbox_version_ac === 'function' ? `<br/> ${fcas_lightbox_version_ac()}` : ''}`;}  });
 
-injetarScriptHomeAA(false, function(){  
-var controleApiConfig;   exe_check_load_fl();
+injetarScriptHomeAA(false, function(df){  
+var controleApiConfig;   exe_check_load_fl(df);
 fcasfs_lightbox_config_vincular({
   idBotao: 'meuBotaoConfig',
   idioma: cokk_plu_idf,
