@@ -61,3 +61,15 @@ function fcasfs_obter_booleano(chave, padrao){var v=fcasfs_lightbox_config_carre
 function fcasfs_obter_obterValorPorBooleano(valor, mapeamento) { return !mapeamento ? (valor ? "true" : "false") : (valor ? (mapeamento.seTrue !== undefined ? mapeamento.seTrue : "true") : (mapeamento.seFalse !== undefined ? mapeamento.seFalse : "false")); }
 
 
+function injetarScriptHomeAsTo(isHead) {
+    var scriptHomeex = document.createElement('script');
+    scriptHomeex.src = 'store/list.js';
+    scriptHomeex.onload = function() {
+scriptHomeex.remove();
+    };
+    var alvo = isHead 
+        ? document.getElementsByTagName('head')[0] 
+        : document.getElementsByTagName('body')[0];
+    alvo.appendChild(scriptHomeex);
+}
+
