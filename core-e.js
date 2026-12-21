@@ -974,8 +974,8 @@ window.addEventListener('load', function(){   const target_verappsdd=document.ge
 
 function get_themeforop(){  var dget_themeforop= document.body.classList.contains('dark');  return  dget_themeforop ? "escuro" : "claro";  }
 
-injetarScriptHomeAA(false, function(){   
-var controleApiConfig;   exe_check_load_fl();
+injetarScriptHomeAA(false, function(df){   
+var controleApiConfig;   exe_check_load_fl(df);
 fcasfs_lightbox_config_vincular({
   idBotao: 'meuBotaoConfig',
   idioma: cokk_plu_idf,
