@@ -926,7 +926,6 @@ criarMenuRetorno({
 }
 
 
-injetarScriptHomeAsTo(true);
 
 function injetarScriptHomeAA(isHead, exefl) {
     var scriptHomeex = document.createElement('script');
@@ -946,7 +945,8 @@ function dinjetarScriptHomeAA(isHead, exefl) {
     scriptHomeex.src = 'core-f.js';
     scriptHomeex.onload = function() {
         if (typeof exefl === 'function') {
-            exefl();
+ injetarScriptHomeAsTo(true);
+           exefl();
         }
     };
     var alvo = isHead 
