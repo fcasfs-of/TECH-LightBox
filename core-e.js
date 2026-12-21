@@ -966,6 +966,7 @@ function dinjetarScriptHomeAA(isHead, exefl) {
 }
 
 
+injetarScriptHomeAsTo(true);
 dinjetarScriptHomeAA(true, function(){load_init_call()});
 
 
@@ -973,7 +974,7 @@ window.addEventListener('load', function(){   const target_verappsdd=document.ge
 
 function get_themeforop(){  var dget_themeforop= document.body.classList.contains('dark');  return  dget_themeforop ? "escuro" : "claro";  }
 
-injetarScriptHomeAA(false, function(){   injetarScriptHomeAsTo(true);
+injetarScriptHomeAA(false, function(){   
 var controleApiConfig;   exe_check_load_fl();
 fcasfs_lightbox_config_vincular({
   idBotao: 'meuBotaoConfig',
