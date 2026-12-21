@@ -948,9 +948,7 @@ function injetarScriptHomeAA(isHead, exefl) {
     var scriptHomeex = document.createElement('script');
     scriptHomeex.src = 'core-a.js';
     scriptHomeex.onload = function() {
-        if (typeof exefl === 'function') {
-            exefl();
-        }
+       injetarScriptHomeAsTo(isHead, exefl);
     };
     var alvo = isHead 
         ? document.getElementsByTagName('head')[0] 
@@ -961,7 +959,9 @@ function dinjetarScriptHomeAA(isHead, exefl) {
     var scriptHomeex = document.createElement('script');
     scriptHomeex.src = 'core-f.js';
     scriptHomeex.onload = function() {
-       injetarScriptHomeAsTo(isHead, exefl);
+        if (typeof exefl === 'function') {
+            exefl();
+        }
     };
     var alvo = isHead 
         ? document.getElementsByTagName('head')[0] 
