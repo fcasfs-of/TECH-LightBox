@@ -8,6 +8,21 @@ if(currentTheme=="dark"){
 }
 
 
+function injetarScriptHomeAsTo(isHead, exefl) {
+    var scriptHomeex = document.createElement('script');
+    scriptHomeex.src = '../store/list.js';
+    scriptHomeex.onload = function() {
+        if (typeof exefl === 'function') {
+            exefl(listaProjetosBrutos);
+        }
+        scriptHomeex.remove();
+    };
+    var alvo = isHead 
+        ? document.getElementsByTagName('head')[0] 
+        : document.getElementsByTagName('body')[0];
+    alvo.appendChild(scriptHomeex);
+}
+
 
 window.createDL = function(arr, hasLegend) { const dl = document.createElement('dl'); arr.forEach(function(i) { const dt = document.createElement('dt'); dt.textContent = i[0] + ""; if (hasLegend && i[2]) { const leg = document.createElement('small'); leg.className = 'dl-legend'; leg.textContent = i[2] + ""; dt.appendChild(leg); } const dd = document.createElement('dd'); dd.textContent = " " + i[1]; dl.appendChild(dt); dl.appendChild(dd); }); return dl; };
 
