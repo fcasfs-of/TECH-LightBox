@@ -895,7 +895,7 @@ function exe_check_load_fl(){
  if (location.href.toUpperCase().indexOf(cokk_plsu_enfdd.toUpperCase()) > -1) {    cokk_plu_idf="en";    }
 
 
-if (typeof criarMenuRetorno === 'function'){ 	
+if (typeof criarMenuRetorno === 'function' && typeof verificarPromocao === 'function'){ 	
  var criarMenuRetorno_on=cokk_plu_idf;   var criarMddenuRetorno_on="";
  if(criarMenuRetorno_on=="pt"){   criarMenuRetorno_on="";   }
   if(criarMenuRetorno_on=="en"){   criarMddenuRetorno_on="-en";   }
@@ -945,7 +945,6 @@ function dinjetarScriptHomeAA(isHead, exefl) {
     scriptHomeex.src = 'core-f.js';
     scriptHomeex.onload = function() {
         if (typeof exefl === 'function') {
- injetarScriptHomeAsTo(true);
            exefl();
         }
     };
@@ -963,7 +962,7 @@ window.addEventListener('load', function(){   const target_verappsdd=document.ge
 
 function get_themeforop(){  var dget_themeforop= document.body.classList.contains('dark');  return  dget_themeforop ? "escuro" : "claro";  }
 
-injetarScriptHomeAA(false, function(){
+injetarScriptHomeAA(false, function(){   injetarScriptHomeAsTo(true);
 var controleApiConfig;   exe_check_load_fl();
 fcasfs_lightbox_config_vincular({
   idBotao: 'meuBotaoConfig',
