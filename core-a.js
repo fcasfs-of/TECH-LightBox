@@ -11,7 +11,7 @@ function fcasfs_lightbox_config_salvar(c,v){localStorage.setItem('fcasfs_lightbo
 function fcasfs_lightbox_config_carregar(c){return localStorage.getItem('fcasfs_lightbox_config_'+c)}  
 function fcasfs_lightbox_config_remover(c){localStorage.removeItem('fcasfs_lightbox_config_'+c)}  
 function fcasfs_obter_booleano(c,p){var v=fcasfs_lightbox_config_carregar(c);return v!==null?v==='true':(p!==undefined?!!p:true)}   
-function fcasfs_lightbox_config_gerenciarOverflow(removerDefinitivamente) {    if (removerDefinitivamente) {        document.body.style.overflow = 'hidden';    } else {        document.body.style.overflow = 'auto';    }}   
+function fcasfs_lightbox_config_gerenciarOverflow(removerDefinitivamente) {    if (removerDefinitivamente) {        document.body.style.overflow = 'hidden';    } else {        document.body.style.overflow = 'auto';    }}     
 
 function fcasfs_lightbox_config_criarApi(idModal,pItens){return{id:idModal,obterValores:function(){var r={};pItens.forEach(function(item){r[item.key]=fcasfs_obter_booleano(item.key,item.padrao)});return r},obterValor:function(chave){var item=pItens.find(function(i){return i.key===chave});return item?fcasfs_obter_booleano(chave,item.padrao):undefined},importarJson:function(jsonStr){try{var d=JSON.parse(jsonStr);if(!d||typeof d!=='object')return false;pItens.forEach(function(item){if(Object.prototype.hasOwnProperty.call(d,item.key)){var val=!!d[item.key];fcasfs_lightbox_config_salvar(item.key,val);if(item.callback)item.callback(val)}});return true}catch(e){return false}}}}
 
