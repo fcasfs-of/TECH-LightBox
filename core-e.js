@@ -901,6 +901,7 @@ if (typeof criarMenuRetorno === 'function' && typeof verificarPromocao === 'func
   if(criarMenuRetorno_on=="en"){   criarMddenuRetorno_on="-en";   }
 
 var estiloPromocao_token = verificarPromocao(itnr, "1002", cokk_plu_idf);
+if (typeof exibirAvisoPromocao === 'function'){ 	exibirAvisoPromocao(itnr, "1002", "aviso_token-promo", cokk_plu_idf);    }
 
 criarMenuRetorno({
     idioma: cokk_plu_idf,
