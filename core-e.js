@@ -927,11 +927,14 @@ criarMenuRetorno({
 
 
 
-function injetarScriptHomeAsTo(isHead) {
+function injetarScriptHomeAsTo(isHead, exefl) {
     var scriptHomeex = document.createElement('script');
     scriptHomeex.src = 'store/list.js';
     scriptHomeex.onload = function() {
-scriptHomeex.remove();
+        if (typeof exefl === 'function') {
+            exefl();
+        }
+        scriptHomeex.remove();
     };
     var alvo = isHead 
         ? document.getElementsByTagName('head')[0] 
@@ -942,9 +945,7 @@ function injetarScriptHomeAA(isHead, exefl) {
     var scriptHomeex = document.createElement('script');
     scriptHomeex.src = 'core-a.js';
     scriptHomeex.onload = function() {
-        if (typeof exefl === 'function') {
-            exefl();
-        }
+       injetarScriptHomeAsTo(isHead, exefl);
     };
     var alvo = isHead 
         ? document.getElementsByTagName('head')[0] 
@@ -956,7 +957,7 @@ function dinjetarScriptHomeAA(isHead, exefl) {
     scriptHomeex.src = 'core-f.js';
     scriptHomeex.onload = function() {
         if (typeof exefl === 'function') {
-           exefl();
+            exefl();
         }
     };
     var alvo = isHead 
@@ -966,7 +967,6 @@ function dinjetarScriptHomeAA(isHead, exefl) {
 }
 
 
-injetarScriptHomeAsTo(true);
 dinjetarScriptHomeAA(true, function(){load_init_call()});
 
 
