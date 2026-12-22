@@ -11,8 +11,8 @@ function fecharJanelaModal(idDoProjeto) { var m = document.getElementById('modal
 function abrirModalTech(idDoProjeto) { var m = document.getElementById('modaltech-' + idDoProjeto); if (m) { m.style.display = 'flex'; } }
 function fecharModalTech(idDoProjeto) { var m = document.getElementById('modaltech-' + idDoProjeto); if (m) { m.style.display = 'none'; } }
 
-function formatarPreco(valor) { return (parseFloat(String(valor).replace(',', '.')) || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
-function realParaDolar(real, cotacao) { return (real = parseFloat(String(real).replace(',', '.')) || 0, cotacao = parseFloat(String(cotacao).replace(',', '.')) || 0, real > 0 ? Number((cotacao > 0 ? real / cotacao : real).toFixed(2)) : 0); }
+function formatarPreco(valor) { return (parseFloat(String(valor).replace(',', '.')) || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }   
+function realParaDolar(real, cotacao) { return (real = parseFloat(String(real).replace(',', '.')) || 0, cotacao = parseFloat(String(cotacao).replace(',', '.')) || 0, real > 0 ? Number((cotacao > 0 ? real / cotacao : real).toFixed(2)) : 0); }  
 
 function obterUrlCompra(tipo, textoMsg, assunto, titulo) { if (tipo === "whatsapp") { return 'https://wa.me/' + configGlobal.whatsapp + '?text=' + encodeURIComponent(textoMsg); } if (tipo === "email") { return 'mailto:' + configGlobal.email + '?subject=' + encodeURIComponent(assunto + ' - ' + titulo) + '&body=' + encodeURIComponent(textoMsg); } return '#'; }
 
