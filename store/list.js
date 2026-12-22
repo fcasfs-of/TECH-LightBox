@@ -1,5 +1,7 @@
 var ProjetosBrCotacaoUD="6,80";
 
+var listaProjetosTaxas = { pt: 0, en: 4 };
+
 var listaProjetosBrutos = [
   {
     "id": Number("0001002"),
