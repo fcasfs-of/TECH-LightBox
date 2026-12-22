@@ -891,7 +891,7 @@ Object.keys(modaisDisponiveis).forEach(function(idBotao) {
 
 var cokk_plu_idf="pt";
 
-function exe_check_load_fl(itnr){   
+function exe_check_load_fl(itnr,cot){   
   cokk_plu_enfd="/en";     cokk_plsu_enfdd="-en"; 
  if (location.href.toUpperCase().indexOf(cokk_plu_enfd.toUpperCase()) > -1) {    cokk_plu_idf="en";    }
  if (location.href.toUpperCase().indexOf(cokk_plsu_enfdd.toUpperCase()) > -1) {    cokk_plu_idf="en";    }
@@ -902,7 +902,7 @@ if (typeof criarMenuRetorno === 'function' && typeof verificarPromocao === 'func
  if(criarMenuRetorno_on=="pt"){   criarMenuRetorno_on="";   }
   if(criarMenuRetorno_on=="en"){   criarMddenuRetorno_on="-en";   }
 
-var estiloPromocao_token = verificarPromocao(itnr, "1002", cokk_plu_idf);
+var estiloPromocao_token = verificarPromocao(itnr, cot, "1002", cokk_plu_idf);
 if (typeof exibirAvisoPromocao === 'function'){ 	exibirAvisoPromocao(itnr, "1002", "aviso_token-promo", cokk_plu_idf);    }
     
 criarMenuRetorno({
@@ -936,7 +936,7 @@ function injetarScriptHomeAsTo(isHead, exefl) {
     scriptHomeex.src = 'store/list.js';
     scriptHomeex.onload = function() {
         if (typeof exefl === 'function') {
-            exefl(listaProjetosBrutos);
+            exefl(listaProjetosBrutos, ProjetosBrCotacaoUD || "");
         }
         scriptHomeex.remove();
     };
@@ -978,8 +978,8 @@ function get_themeforop(){  var dget_themeforop= document.body.classList.contain
 
 window.addEventListener('load', function(){   const target_verappsdd=document.getElementById('app_versiondisplay');if(target_verappsdd){target_verappsdd.innerHTML=`${typeof fcas_lightbox_version_ac === 'function' ? `<br/> ${fcas_lightbox_version_ac()}` : ''}`;}  });
 
-injetarScriptHomeAA(false, function(df){  
-var controleApiConfig;   exe_check_load_fl(df);
+injetarScriptHomeAA(false, function(df, vf){  
+var controleApiConfig;   exe_check_load_fl(df, vf);
 fcasfs_lightbox_config_vincular({
   idBotao: 'meuBotaoConfig',
   idioma: cokk_plu_idf,
