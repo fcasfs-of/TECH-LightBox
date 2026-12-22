@@ -1,4 +1,4 @@
-var ProjetosBrCotacaoUD="5,40";
+var ProjetosBrCotacaoUD="6,80";
 
 var listaProjetosBrutos = [
   {
