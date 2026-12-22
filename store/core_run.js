@@ -13,7 +13,7 @@ function fecharModalTech(idDoProjeto) { var m = document.getElementById('modalte
 
 function formatarPreco(valor) { return (parseFloat(String(valor).replace(',', '.')) || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }   
 function realParaDolar(real, cotacao) { return (real = parseFloat(String(real).replace(',', '.')) || 0, cotacao = parseFloat(String(cotacao).replace(',', '.')) || 0, real > 0 ? Number((cotacao > 0 ? real / cotacao : real).toFixed(2)) : 0); }  
-function aplicarTaxa(valor, idioma) { var v = Number(valor); if (typeof listaProjetosTaxas === "object" && listaProjetosTaxas !== null && !Array.isArray(listaProjetosTaxas)) { var chave = idioma === "en" ? "en" : "pt"; if (listaProjetosTaxas[chave] !== undefined && listaProjetosTaxas[chave] !== null && String(listaProjetosTaxas[chave]).trim() !== "") { v += Number(listaProjetosTaxas[chave]); } } return v; }
+function aplicarTaxa(valor, idioma) { var v = Number(valor); if (isNaN(v) || typeof listaProjetosTaxas !== "object" || listaProjetosTaxas === null || Array.isArray(listaProjetosTaxas)) return valor; var chave = idioma === "en" ? "en" : "pt"; var taxa = Number(listaProjetosTaxas[chave]); if (listaProjetosTaxas[chave] === undefined || listaProjetosTaxas[chave] === null || String(listaProjetosTaxas[chave]).trim() === "" || isNaN(taxa)) return valor; return v + taxa; }
 
 function obterUrlCompra(tipo, textoMsg, assunto, titulo) { if (tipo === "whatsapp") { return 'https://wa.me/' + configGlobal.whatsapp + '?text=' + encodeURIComponent(textoMsg); } if (tipo === "email") { return 'mailto:' + configGlobal.email + '?subject=' + encodeURIComponent(assunto + ' - ' + titulo) + '&body=' + encodeURIComponent(textoMsg); } return '#'; }
 
