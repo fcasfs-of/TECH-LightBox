@@ -11,8 +11,6 @@
  if (location.href.toUpperCase().indexOf(cokk_plu_enfd.toUpperCase()) > -1) {    cokk_plu_idf="en";     }  
  if (location.href.toUpperCase().indexOf(cokk_plsu_enfdd.toUpperCase()) > -1) {    cokk_plu_idf="en";     }  
 
-const dados_fcas_lighbx_iniciarEfeitoPagina = { data: "", tempo: "10s", aniversario: "04-27", opacidade: "0.5", classes: [], personalizadoss: [] };
-
 function fcas_adicionarParametroURL(chave, valor) { if (chave && chave.trim()) { const e = new URLSearchParams(window.location.search); if (valor && String(valor).trim()) { e.set(chave.trim(), valor); } else { e.delete(chave.trim()); } window.history.replaceState({}, '', e.toString() ? `?${e.toString()}` : window.location.pathname); } }
 
 function fcas_obterGrupoAtivo() { const el = document.querySelector('.fcas-parent-container .fcas-sidebar .fcas-sidebar-item.active'); return el && el.getAttribute('data-target') ? el.getAttribute('data-target').replace('fcas-grupo-', '') : ''; }
