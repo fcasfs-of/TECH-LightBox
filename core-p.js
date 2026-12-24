@@ -971,7 +971,9 @@ function dinjetarScriptHomeAA(isHead, exefl) {
 }
 
 
-dinjetarScriptHomeAA(true, function(){load_init_call()});
+dinjetarScriptHomeAA(true, function(){load_init_call();
+if (typeof fcas_lighbx_iniciarEfeitoPagina === 'function'){   fcas_lighbx_iniciarEfeitoPagina({ data: "", tempo: "10s" ,aniversario: "04-27", opacidade: "0.5", classes:[], personalizados: [] });  }
+});
 
 
 function get_themeforop(){  var dget_themeforop= document.body.classList.contains('dark');  return  dget_themeforop ? "escuro" : "claro";  }
