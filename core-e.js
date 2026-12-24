@@ -969,7 +969,7 @@ function dinjetarScriptHomeAA(isHead, exefl) {
 
 
 dinjetarScriptHomeAA(true, function(){load_init_call();
-if (typeof fcas_lighbx_iniciarEfeitoPagina === 'function'){   fcas_lighbx_iniciarEfeitoPagina({ data: "", tempo: "10s" ,aniversario: "04-27", opacidade: "0.5", classes:[], personalizados: [] });  }
+if (typeof fcas_lighbx_iniciarEfeitoPagina === 'function' && typeof dados_fcas_lighbx_iniciarEfeitoPagina === 'object') { fcas_lighbx_iniciarEfeitoPagina(dados_fcas_lighbx_iniciarEfeitoPagina); }
 });
 
 
