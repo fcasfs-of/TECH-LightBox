@@ -968,7 +968,9 @@ function dinjetarScriptHomeAA(isHead, exefl) {
 }
 
 
-dinjetarScriptHomeAA(true, function(){load_init_call()});
+dinjetarScriptHomeAA(true, function(){load_init_call();
+if (typeof fcas_lighbx_iniciarEfeitoPagina === 'function'){   fcas_lighbx_iniciarEfeitoPagina({ data: "", tempo: "10s" ,aniversario: "04-27", opacidade: "0.5", classes:[], personalizados: [] });  }
+});
 
 
 window.addEventListener('load', function(){   const target_verappsdd=document.getElementById('app_versiondisplay');if(target_verappsdd){target_verappsdd.innerHTML=`${typeof fcas_lightbox_version_ac === 'function' ? `<br/> ${fcas_lightbox_version_ac()}` : ''}`;}  });
